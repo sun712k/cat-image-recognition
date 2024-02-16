@@ -1,6 +1,6 @@
 # Purrfect Identification: Image Classification for Recognizing My Cat and other Cats
 
-<img src="https://github.com/sun712k/cat-recognition/blob/7bdd3fe48f2affdbbf1983127245fb5976eefde3/image/mellow%20face_recognized.jpg" alt="Image" width="70%">
+<img src="https://github.com/sun712k/cat-recognition/blob/7bdd3fe48f2affdbbf1983127245fb5976eefde3/image/mellow%20face_recognized.jpg" alt="Image" width="60%">
 
 ### Project Overview
 The goal of this project is to develop an image classification model capable of accurately distinguishing between images of cats and my own cat, Mellow. It utilizes a combination of images of diverse cat breeds sourced from online repositories and personal photos of Mellow. Given the limited availability of data, transfer learning techniques are employed to enhance model performance. The model achieved a training accuracy of 100% and a validation accuracy of 95%.
@@ -17,8 +17,8 @@ Transfer learning techniques, specifically InceptionV3 and EfficientNetV2B0, are
 - Model 3: a transfer learning(EfficientNetV2B0) with different top layers
 - Model 4: a transfer learning(EfficientNetV2B0) with optimal learning rate
 - Model 5: a transfer learning(EfficientNetV2B0) with fine-tuning
-![image](https://github.com/sun712k/cat-recognition/assets/120434553/37ab9633-0b7a-4754-b105-71b9bff9a4ed)
 
+![image](https://github.com/sun712k/cat-recognition/assets/120434553/ff14aa86-53ce-4d83-8d2e-253055d1fc70)
 
 ### Conclusion
 The model demonstrates robust performance with 100% accuracy on the test data. When the predicted probability threshold is set at 0.5, there is a slight decrease in accuracy when distinguishing between my cat and other Siamese cats. However, raising the threshold to over 0.70 significantly improves the model's performance, showcasing proficiency in classifying my cat from different species, including Siamese cats with the same color point. Despite the constraints of the very small dataset, the model performs admirably overall. It holds potential for various useful applications, such as an automatic feeder for multi-cat homes or a door that automatically opens by recognizing the owner's outdoor cat.
