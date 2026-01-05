@@ -1,4 +1,4 @@
-# Purrfect Cat Image Recognition: Classification for My Cat and other Cats
+# Image Classification: Distinguishing Specific Felines via Transfer Learning
 
 <img src="https://github.com/sun712k/cat-recognition/blob/7bdd3fe48f2affdbbf1983127245fb5976eefde3/image/mellow%20face_recognized.jpg" alt="Image" width="60%">
 
